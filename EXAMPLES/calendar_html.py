@@ -13,4 +13,6 @@ html_file_name = f'calendar_{current_year}.html'
 
 with open(html_file_name, 'w') as calendar_out:
     calendar_out.write(formatted_month)  # write HTML to file
-    webbrowser.open("file://" + os.path.realpath(html_file_name))  # open HTML in web browser
+
+# webbrowser.open("file://" + os.path.realpath(html_file_name))  # open HTML in web browser
+webbrowser.open("https://www.python.org")

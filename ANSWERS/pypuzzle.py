@@ -8,11 +8,15 @@ with open('../DATA/puzzle.data', 'rb') as puzzle_in:
 
     values = layout.unpack(puzzle_data)
 
-    bytes = [int(v) for v in  values]
+    raw_bytes = [int(v) for v in  values]
 
-    name_letters = [chr(b) for b in bytes]
+    name_letters = [chr(b) for b in raw_bytes]
 
     print(''.join(name_letters))
+
+    print(f"{bytes(raw_bytes).decode() = }")
+    
+
 
 
 # one-liner version -- just don't do this in production!!

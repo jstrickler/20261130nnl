@@ -12,7 +12,7 @@ os.environ[count_key] = "42"  # set environment variable
 print("count is", os.environ[count_key], "user is", os.environ[user_key])  # os.environ is a dictionary
 print("count is", os.environ.get(count_key), "user is", os.environ.get(user_key))  # os.environ.get() is safer than os.environ[]
 user = os.getenv(user_key)  # os.getenv() is shortcut for os.environ.get()
-count = os.getenv(count_key)
+count = os.getenv(count_key, 0)
 print("count is", count, "user is", user)
 cmd = f"count is ${count_key} user is ${user_key}"
 print("cmd:", cmd)
