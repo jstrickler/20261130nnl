@@ -5,6 +5,7 @@ FOLDER = "../DATA"
 
 file_names = 'alice.txt', 'parrot.txt', 'words.txt'
 
+#  { key:value for var in sequence}
 file_info = {name: os.path.getsize(os.path.join(FOLDER, name)) for name in file_names}
 
 pprint(file_info)

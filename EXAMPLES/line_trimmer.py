@@ -6,3 +6,12 @@ def trimmed(file_name):
 mary_in = trimmed('../DATA/mary.txt')
 for trimmed_line in mary_in:
     print(trimmed_line)
+
+
+with  open('../DATA/mary.txt') as mary_in:
+    for raw_line  in mary_in:
+        print(raw_line.rstrip())
+
+with open('../DATA/mary.txt') as mary_in:
+    all_lines = (line.rstrip() for line in mary_in)
+    # use lines here...

@@ -7,3 +7,8 @@ s2 = sum(x * x for x in range(10))  # with generator expression, only one square
 print(s1, s2)
 print()
 
+squares = (x * x for x in range(10))
+print(squares)
+for square in squares:
+    print(square)
+

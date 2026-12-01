@@ -16,3 +16,6 @@ print()
 g = globals()
 g['COLOR'] = "blue"  # create a new variable
 print("COLOR:", COLOR)
+
+g['hello'] = lambda: print("hello")
+hello()

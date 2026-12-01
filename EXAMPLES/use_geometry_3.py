@@ -1,4 +1,7 @@
-from geometry import circle_area, rectangle_area, square_area
+from geometry import circle_area, rectangle_area, square_area, PI
+
+print(f"{PI = }")
+
 
 circle = circle_area(8)
 print(f"{circle = }")

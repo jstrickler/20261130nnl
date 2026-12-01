@@ -11,6 +11,9 @@ import math   # load math.py
 
 PI = math.pi
 
+def _helper():  #  "private"
+    pass
+
 def circle_area(diameter):
     """
     Compute the area of a circle from a given diameter
@@ -41,6 +44,7 @@ def square_area(side):
     return side ** 2
 
 if __name__ == "__main__":
+    # only if run directly as script
     area1 = square_area(15)
     print(f"area1: {area1}")
     
