@@ -1,58 +1,92 @@
-import sys
-import os
+# -*- coding: utf-8 -*-
 
+################################################################################
+## Form generated from reading UI file 'standard_dialogs.ui'
+##
+## Created by: Qt User Interface Compiler version 6.12.1
+##
+## WARNING! All changes made in this file will be lost when recompiling UI file!
+################################################################################
 
-from PyQt5.QtWidgets import QMainWindow, QApplication, QFileDialog, QColorDialog, QErrorMessage, QInputDialog
-from PyQt5.QtGui import QColor
+from PySide6.QtCore import (QCoreApplication, QDate, QDateTime, QLocale,
+    QMetaObject, QObject, QPoint, QRect,
+    QSize, QTime, QUrl, Qt)
+from PySide6.QtGui import (QAction, QBrush, QColor, QConicalGradient,
+    QCursor, QFont, QFontDatabase, QGradient,
+    QIcon, QImage, QKeySequence, QLinearGradient,
+    QPainter, QPalette, QPixmap, QRadialGradient,
+    QTransform)
+from PySide6.QtWidgets import (QApplication, QLabel, QMainWindow, QMenu,
+    QMenuBar, QPushButton, QSizePolicy, QStatusBar,
+    QVBoxLayout, QWidget)
 
-from ui_standard_dialogs import Ui_StandardDialogs
+class Ui_StandardDialogs(object):
+    def setupUi(self, StandardDialogs):
+        if not StandardDialogs.objectName():
+            StandardDialogs.setObjectName(u"StandardDialogs")
+        StandardDialogs.resize(285, 221)
+        self.actionQuit = QAction(StandardDialogs)
+        self.actionQuit.setObjectName(u"actionQuit")
+        self.centralwidget = QWidget(StandardDialogs)
+        self.centralwidget.setObjectName(u"centralwidget")
+        self.verticalLayoutWidget = QWidget(self.centralwidget)
+        self.verticalLayoutWidget.setObjectName(u"verticalLayoutWidget")
+        self.verticalLayoutWidget.setGeometry(QRect(-1, 3, 279, 165))
+        self.verticalLayout = QVBoxLayout(self.verticalLayoutWidget)
+        self.verticalLayout.setObjectName(u"verticalLayout")
+        self.verticalLayout.setContentsMargins(0, 0, 0, 0)
+        self.btColor = QPushButton(self.verticalLayoutWidget)
+        self.btColor.setObjectName(u"btColor")
 
-class StandardDialogsMain(QMainWindow):
-    def __init__(self):
-        QMainWindow.__init__(self)
+        self.verticalLayout.addWidget(self.btColor)
 
-        self.ui = Ui_StandardDialogs()
-        self.ui.setupUi(self)
+        self.btFile = QPushButton(self.verticalLayoutWidget)
+        self.btFile.setObjectName(u"btFile")
 
-        self.ui.actionQuit.triggered.connect(lambda:self.close())
+        self.verticalLayout.addWidget(self.btFile)
 
-        # Connect up the buttons.
-        self.ui.btFile.clicked.connect(self._choose_file)  # setup buttons to invoke builtin dialogs
-        self.ui.btColor.clicked.connect(self._choose_color)
-        self.ui.btMessage.clicked.connect(self._show_error)
-        self.ui.btInput.clicked.connect(self._get_input)
-           # self.ui.BUTTON_NAME.clicked.connect(self._pushed)
+        self.btMessage = QPushButton(self.verticalLayoutWidget)
+        self.btMessage.setObjectName(u"btMessage")
 
-    def _choose_file(self):
-        full_path, _ = QFileDialog.getOpenFileName(self, 'Open file', os.getcwd()) # invoke open-file dialog (starts in current directory); returns tuple of selected file path and an empty string
-        file_name = os.path.basename(full_path)
-        self.ui.statusbar.showMessage("You chose: " + file_name) # update statusbar with chosen filename
+        self.verticalLayout.addWidget(self.btMessage)
 
-    def _choose_color(self):
-        result = QColorDialog.getColor() # invoke color selector dialog and return result
-        self.ui.statusbar.showMessage(
-            "You chose #{0:02x}{1:02x}{2:02x} ({0},{1},{2})".format(
-                result.red(),  # result has methods to retrieve color values
-                result.green(),
-                result.blue()
-            )
-        )
+        self.btInput = QPushButton(self.verticalLayoutWidget)
+        self.btInput.setObjectName(u"btInput")
 
+        self.verticalLayout.addWidget(self.btInput)
 
-    def _show_error(self):
-        em = QErrorMessage(self)  # invoke error message dialog with specified message
-        em.showMessage("There is a problem")
-        self.ui.statusbar.showMessage('Diplaying Error')
+        self.label = QLabel(self.verticalLayoutWidget)
+        self.label.setObjectName(u"label")
 
-    def _get_input(self):
-        text, ok = QInputDialog.getText(self, 'Input Dialog',
-            'Enter your name:')  # invoke input dialog with prompt; returns entered text and boolean flag -- True if user pressed OK, False if user pressed Cancel
-        if ok:
-            self.ui.statusbar.showMessage("Your name is " + text)
+        self.verticalLayout.addWidget(self.label)
 
-if __name__ == '__main__':
-    app = QApplication(sys.argv)
-    main = StandardDialogsMain()
-    main.show()
-    sys.exit(app.exec_())
+        StandardDialogs.setCentralWidget(self.centralwidget)
+        self.menubar = QMenuBar(StandardDialogs)
+        self.menubar.setObjectName(u"menubar")
+        self.menubar.setGeometry(QRect(0, 0, 285, 25))
+        self.menuFile = QMenu(self.menubar)
+        self.menuFile.setObjectName(u"menuFile")
+        StandardDialogs.setMenuBar(self.menubar)
+        self.statusbar = QStatusBar(StandardDialogs)
+        self.statusbar.setObjectName(u"statusbar")
+        StandardDialogs.setStatusBar(self.statusbar)
+
+        self.menubar.addAction(self.menuFile.menuAction())
+        self.menuFile.addAction(self.actionQuit)
+
+        self.retranslateUi(StandardDialogs)
+
+        QMetaObject.connectSlotsByName(StandardDialogs)
+    # setupUi
+
+    def retranslateUi(self, StandardDialogs):
+        StandardDialogs.setWindowTitle(QCoreApplication.translate("StandardDialogs", u"StandardDialogs", None))
+        self.actionQuit.setText(QCoreApplication.translate("StandardDialogs", u"Quit", None))
+        self.btColor.setText(QCoreApplication.translate("StandardDialogs", u"Select Color", None))
+        self.btFile.setText(QCoreApplication.translate("StandardDialogs", u"Select File", None))
+        self.btMessage.setText(QCoreApplication.translate("StandardDialogs", u"Show Error Message", None))
+        self.btInput.setText(QCoreApplication.translate("StandardDialogs", u"Input Text", None))
+        self.label.setText(QCoreApplication.translate("StandardDialogs", u"Push a button...", None))
+        self.menuFile.setTitle(QCoreApplication.translate("StandardDialogs", u"File", None))
+    # retranslateUi
 

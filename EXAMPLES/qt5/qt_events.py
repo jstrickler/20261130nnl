@@ -1,7 +1,7 @@
 import sys 
 import types 
 
-from PyQt5.QtWidgets import QMainWindow, QApplication 
+from PySide6.QtWidgets import QMainWindow, QApplication 
 from ui_events import Ui_Events 
 
 def fprint(*args): 

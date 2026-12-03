@@ -1,9 +1,9 @@
 import sys
 
-from PyQt5.QtWidgets import QMainWindow, QApplication
-from PyQt5.QtGui import QRegExpValidator, QIntValidator
-from PyQt5.QtGui import QDoubleValidator
-from PyQt5.QtCore import QRegExp
+from PySide6.QtWidgets import QMainWindow, QApplication
+from PySide6.QtGui import  QRegularExpressionValidator, QIntValidator
+from PySide6.QtGui import QDoubleValidator
+from PySide6.QtCore import QRegularExpression
 
 from ui_validators import Ui_Validators
 
@@ -21,12 +21,12 @@ class ValidatorsMain(QMainWindow):
 
     def _set_validators(self):
         # Set up the validators (could be in separate function or module)
-        reg_ex = QRegExp(r"[A-Za-z0-9]{1,10}") # create Qt regular expression object (note use of raw string)
-        val_alphanum = QRegExpValidator(reg_ex, self.ui.le_alphanum)  # create regex validator from regex object
+        reg_ex = QRegularExpression(r"[A-Za-z0-9]{1,10}") # create Qt regular expression object (note use of raw string)
+        val_alphanum = QRegularExpressionValidator(reg_ex, self.ui.le_alphanum)  # create regex validator from regex object
         self.ui.le_alphanum.setValidator(val_alphanum) # attach validator to line entry field
 
-        reg_ex = QRegExp(r"[a-z ]{0,30}") # create Qt regular expression object (note use of raw string)
-        val_lcspace = QRegExpValidator(reg_ex, self.ui.le_lcspace)  # create regex validator from regex object
+        reg_ex = QRegularExpression(r"[a-z ]{0,30}") # create Qt regular expression object (note use of raw string)
+        val_lcspace = QRegularExpressionValidator(reg_ex, self.ui.le_lcspace)  # create regex validator from regex object
         self.ui.le_lcspace.setValidator(val_lcspace) # attach validator to line entry field
 
         val_nums_1_100 = QIntValidator(1, 100, self.ui.le_nums_1_100)  # create integer validator

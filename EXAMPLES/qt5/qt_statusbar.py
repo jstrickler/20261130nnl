@@ -1,5 +1,5 @@
 import sys
-from PyQt5.QtWidgets import QMainWindow, QApplication
+from PySide6.QtWidgets import QMainWindow, QApplication
 from ui_statusbar import Ui_StatusBar
 
 class StatusBarMain(QMainWindow):
