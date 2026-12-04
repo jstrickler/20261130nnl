@@ -1,7 +1,7 @@
 import sys
 import re
 
-from PyQt5.QtWidgets import QMainWindow, QApplication, QFileDialog
+from PySide6.QtWidgets import QMainWindow, QApplication, QFileDialog
 from ui_wordfinder import Ui_WordFinder
 
 class WordFinderMain(QMainWindow):

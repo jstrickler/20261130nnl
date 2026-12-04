@@ -11,6 +11,8 @@ code_snippets = [
     '''{ x: (d1[x], d2[x]) for x in d1}''',
     '''{ x: (y, d2[x]) for x, y in d1.items()}''',
     '''dict(zip(d1.keys(),zip(d1.values(), d2.values())))''',
+    '''d1.update(d2)''',
+    '''d1 | d2'''
 ]
 
 for code_snippet in code_snippets:

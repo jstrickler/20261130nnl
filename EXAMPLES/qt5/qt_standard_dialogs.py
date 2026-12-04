@@ -2,8 +2,8 @@ import sys
 import os
 
 
-from PyQt5.QtWidgets import QMainWindow, QApplication, QFileDialog, QColorDialog, QErrorMessage, QInputDialog
-from PyQt5.QtGui import QColor
+from PySide6.QtWidgets import QMainWindow, QApplication, QFileDialog, QColorDialog, QErrorMessage, QInputDialog
+from PySide6.QtGui import QColor
 
 from ui_standard_dialogs import Ui_StandardDialogs
 

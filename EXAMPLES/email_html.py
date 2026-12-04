@@ -16,6 +16,7 @@ Hello at {TIMESTAMP}.
 Testing text-only email from Python
 """
 
+# IRL, use a template
 HTML_BODY = f"""
 <html>
 <head></head>

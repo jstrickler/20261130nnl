@@ -19,3 +19,6 @@ def test_three():
 @pytest.mark.db
 def test_four():
     assert 1
+
+if __name__ == "__main__":
+    pytest.main(["-v", __file__])

@@ -13,6 +13,10 @@ NewClass = type("NewClass", (), {  # create class using type() -- parameters are
     'state': 'Ohio',
 })
 
+# class NewClass:
+#     ....
+
+
 n1 = NewClass()  # create instance of new class
 
 n1.hello1()  # call instance method

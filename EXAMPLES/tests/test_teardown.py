@@ -7,10 +7,12 @@ def colors():
 
 @pytest.fixture
 def teardown():
-    yield None
+    print("\n****** SETUP BEFORE TEST ******")
+    yield "tearing down"
     print("\n******* TEARDOWN AFTER TEST *******")
 
 
 def test_beforeafter(teardown, colors):
+    assert teardown == "tearing down"
     assert 'green' in colors
 

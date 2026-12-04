@@ -4,3 +4,7 @@ def test_two_plus_two_equals_four():
 
 def test_three_is_greater_than_two():
     assert 3 > 2
+
+def test_rutabaga():
+    print("Hello!")
+    assert True

@@ -15,3 +15,6 @@ with sqlite3.connect("../DATA/presidents.db") as conn:  # connect to the databas
         print(f"{term:2d} {firstname:25} {lastname:20} {party}")
     print()
 
+
+print(f"{sqlite3.paramstyle = }")
+

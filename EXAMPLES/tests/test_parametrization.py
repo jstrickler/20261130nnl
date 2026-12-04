@@ -1,10 +1,6 @@
 import pytest
 from .silly import Silly
     
-@pytest.fixture
-def silly_object():
-    return Silly()  # fixture returns instance of Silly class which contains triple() method
-
 # List of values for testing containing input and expected result
 test_data = [
     (5, 15), ('a', 'aaa'), (False, False), (True, 3), (0, 0), ([True], [True, True, True])

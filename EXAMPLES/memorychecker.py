@@ -16,7 +16,7 @@ class MemoryChecker():
         return self.process.memory_info().rss  # Return memory use for PID
 
 if __name__ == '__main__':
-    mc = MemoryChecker()
+    mc = MemoryChecker()   #  mc.get_memory_usage()
     print(mc())  # can call at any time to get current memory use
     big_list = [0] * 10_000_000
     print(mc())

@@ -1,67 +1,94 @@
 # -*- coding: utf-8 -*-
 
-# Form implementation generated from reading ui file 'wordfinder.ui'
-#
-# Created by: PyQt5 UI code generator 5.6
-#
-# WARNING! All changes made in this file will be lost!
+################################################################################
+## Form generated from reading UI file 'wordfinder.ui'
+##
+## Created by: Qt User Interface Compiler version 6.12.1
+##
+## WARNING! All changes made in this file will be lost when recompiling UI file!
+################################################################################
 
-from PyQt5 import QtCore, QtGui, QtWidgets
+from PySide6.QtCore import (QCoreApplication, QDate, QDateTime, QLocale,
+    QMetaObject, QObject, QPoint, QRect,
+    QSize, QTime, QUrl, Qt)
+from PySide6.QtGui import (QAction, QBrush, QColor, QConicalGradient,
+    QCursor, QFont, QFontDatabase, QGradient,
+    QIcon, QImage, QKeySequence, QLinearGradient,
+    QPainter, QPalette, QPixmap, QRadialGradient,
+    QTransform)
+from PySide6.QtWidgets import (QApplication, QHBoxLayout, QLabel, QLineEdit,
+    QMainWindow, QMenu, QMenuBar, QPlainTextEdit,
+    QPushButton, QSizePolicy, QStatusBar, QVBoxLayout,
+    QWidget)
 
 class Ui_WordFinder(object):
     def setupUi(self, WordFinder):
-        WordFinder.setObjectName("WordFinder")
+        if not WordFinder.objectName():
+            WordFinder.setObjectName(u"WordFinder")
         WordFinder.resize(408, 353)
-        self.centralwidget = QtWidgets.QWidget(WordFinder)
-        self.centralwidget.setObjectName("centralwidget")
-        self.verticalLayoutWidget = QtWidgets.QWidget(self.centralwidget)
-        self.verticalLayoutWidget.setGeometry(QtCore.QRect(14, 11, 381, 284))
-        self.verticalLayoutWidget.setObjectName("verticalLayoutWidget")
-        self.verticalLayout = QtWidgets.QVBoxLayout(self.verticalLayoutWidget)
+        self.actionLoad = QAction(WordFinder)
+        self.actionLoad.setObjectName(u"actionLoad")
+        self.actionQuit = QAction(WordFinder)
+        self.actionQuit.setObjectName(u"actionQuit")
+        self.centralwidget = QWidget(WordFinder)
+        self.centralwidget.setObjectName(u"centralwidget")
+        self.verticalLayoutWidget = QWidget(self.centralwidget)
+        self.verticalLayoutWidget.setObjectName(u"verticalLayoutWidget")
+        self.verticalLayoutWidget.setGeometry(QRect(14, 11, 381, 284))
+        self.verticalLayout = QVBoxLayout(self.verticalLayoutWidget)
+        self.verticalLayout.setObjectName(u"verticalLayout")
         self.verticalLayout.setContentsMargins(0, 0, 0, 0)
-        self.verticalLayout.setObjectName("verticalLayout")
-        self.horizontalLayout = QtWidgets.QHBoxLayout()
-        self.horizontalLayout.setObjectName("horizontalLayout")
-        self.labPattern = QtWidgets.QLabel(self.verticalLayoutWidget)
-        self.labPattern.setObjectName("labPattern")
+        self.horizontalLayout = QHBoxLayout()
+        self.horizontalLayout.setObjectName(u"horizontalLayout")
+        self.labPattern = QLabel(self.verticalLayoutWidget)
+        self.labPattern.setObjectName(u"labPattern")
+
         self.horizontalLayout.addWidget(self.labPattern)
-        self.lePattern = QtWidgets.QLineEdit(self.verticalLayoutWidget)
-        self.lePattern.setObjectName("lePattern")
+
+        self.lePattern = QLineEdit(self.verticalLayoutWidget)
+        self.lePattern.setObjectName(u"lePattern")
+
         self.horizontalLayout.addWidget(self.lePattern)
-        self.btSearch = QtWidgets.QPushButton(self.verticalLayoutWidget)
-        self.btSearch.setObjectName("btSearch")
+
+        self.btSearch = QPushButton(self.verticalLayoutWidget)
+        self.btSearch.setObjectName(u"btSearch")
+
         self.horizontalLayout.addWidget(self.btSearch)
+
+
         self.verticalLayout.addLayout(self.horizontalLayout)
-        self.teText = QtWidgets.QPlainTextEdit(self.verticalLayoutWidget)
-        self.teText.setObjectName("teText")
+
+        self.teText = QPlainTextEdit(self.verticalLayoutWidget)
+        self.teText.setObjectName(u"teText")
+
         self.verticalLayout.addWidget(self.teText)
+
         WordFinder.setCentralWidget(self.centralwidget)
-        self.menubar = QtWidgets.QMenuBar(WordFinder)
-        self.menubar.setGeometry(QtCore.QRect(0, 0, 408, 25))
-        self.menubar.setObjectName("menubar")
-        self.menuFile = QtWidgets.QMenu(self.menubar)
-        self.menuFile.setObjectName("menuFile")
+        self.menubar = QMenuBar(WordFinder)
+        self.menubar.setObjectName(u"menubar")
+        self.menubar.setGeometry(QRect(0, 0, 408, 25))
+        self.menuFile = QMenu(self.menubar)
+        self.menuFile.setObjectName(u"menuFile")
         WordFinder.setMenuBar(self.menubar)
-        self.statusbar = QtWidgets.QStatusBar(WordFinder)
-        self.statusbar.setObjectName("statusbar")
+        self.statusbar = QStatusBar(WordFinder)
+        self.statusbar.setObjectName(u"statusbar")
         WordFinder.setStatusBar(self.statusbar)
-        self.actionLoad = QtWidgets.QAction(WordFinder)
-        self.actionLoad.setObjectName("actionLoad")
-        self.actionQuit = QtWidgets.QAction(WordFinder)
-        self.actionQuit.setObjectName("actionQuit")
+
+        self.menubar.addAction(self.menuFile.menuAction())
         self.menuFile.addAction(self.actionLoad)
         self.menuFile.addAction(self.actionQuit)
-        self.menubar.addAction(self.menuFile.menuAction())
 
         self.retranslateUi(WordFinder)
-        QtCore.QMetaObject.connectSlotsByName(WordFinder)
+
+        QMetaObject.connectSlotsByName(WordFinder)
+    # setupUi
 
     def retranslateUi(self, WordFinder):
-        _translate = QtCore.QCoreApplication.translate
-        WordFinder.setWindowTitle(_translate("WordFinder", "WordFinder"))
-        self.labPattern.setText(_translate("WordFinder", "Pattern:"))
-        self.btSearch.setText(_translate("WordFinder", "Search"))
-        self.menuFile.setTitle(_translate("WordFinder", "File"))
-        self.actionLoad.setText(_translate("WordFinder", "Load..."))
-        self.actionQuit.setText(_translate("WordFinder", "Quit"))
+        WordFinder.setWindowTitle(QCoreApplication.translate("WordFinder", u"WordFinder", None))
+        self.actionLoad.setText(QCoreApplication.translate("WordFinder", u"Load...", None))
+        self.actionQuit.setText(QCoreApplication.translate("WordFinder", u"Quit", None))
+        self.labPattern.setText(QCoreApplication.translate("WordFinder", u"Pattern:", None))
+        self.btSearch.setText(QCoreApplication.translate("WordFinder", u"Search", None))
+        self.menuFile.setTitle(QCoreApplication.translate("WordFinder", u"File", None))
+    # retranslateUi
 

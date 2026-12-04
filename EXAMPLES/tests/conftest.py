@@ -1,7 +1,8 @@
 #!/usr/bin/env python
 from pytest import fixture
 from .silly import Silly
-    
+# import more fixtures
+#     
 @fixture
 def silly_object():
     return Silly()  # fixture returns instance of Silly
@@ -10,3 +11,4 @@ def silly_object():
 def pytest_runtest_setup(item):  # item is test function
     if "test_config" in str(item):
         print(f"Hello from setup, {item}", end=" ")
+

@@ -22,7 +22,7 @@ with sqlite3.connect("../DATA/presidents.db") as s3conn:
     # each parameter is an iterable of values to fill in the placeholdelrs
     s3cursor.executemany(PARTY_UPDATE, TERMS_TO_UPDATE) 
 
-    for param in TERMS_TO_UPDATE:
-        term = param[0]
-        s3cursor.execute(PARTY_QUERY, (term,))
+    for param_set in TERMS_TO_UPDATE:
+        # term = param[0]
+        s3cursor.execute(PARTY_QUERY, param_set)
         print(s3cursor.fetchone())
